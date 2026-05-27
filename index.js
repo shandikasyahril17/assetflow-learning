@@ -1,2 +1,2 @@
 console.log("AssetFlow starting...");
-console.log("Anjay gurinjay makan bajay");
+console.log("Git learning in progress ...");
